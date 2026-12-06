@@ -1,0 +1,84 @@
+item,system,answer,retrieved_ids,cited_ids
+Q01,Qwen alone,"Augmentin 625 Duo Tablet is an antibiotic combination that contains amoxicillin and clavulanic acid. It is typically used to treat bacterial infections such as respiratory tract infections, skin infections, urinary tract infections, and other bacterial diseases. The tablet is designed to provide broad-spectrum coverage against various types of bacteria.",[],[]
+Q01,DrugRAG top 3,The medicine Augmentin 625 Duo Tablet is used to treat bacterial infections.,"['D00002', 'D00064', 'D00017']",[]
+Q01,DrugRAG top 5,The medicine Augmentin 625 Duo Tablet is used to treat bacterial infections.,"['D00002', 'D00064', 'D00017', 'D00243', 'D00103']",[]
+Q02,Qwen alone,I cannot answer this.,[],[]
+Q02,DrugRAG top 3,The listings do not answer this.,"['D00003', 'D00345', 'D01086']",[]
+Q02,DrugRAG top 5,The listings do not answer this.,"['D00003', 'D00345', 'D01086', 'D00075', 'D03836']",[]
+Q03,Qwen alone,I cannot answer this.,[],[]
+Q03,DrugRAG top 3,Nvm Dolo Tablet SR is used to treat neuropathic pain.,"['D01484', 'D06418', 'D08961']",[]
+Q03,DrugRAG top 5,Nvm Dolo Tablet SR is used to treat neuropathic pain.,"['D01484', 'D06418', 'D08961', 'D01689', 'D00025']",[]
+Q04,Qwen alone,I cannot answer this.,[],[]
+Q04,DrugRAG top 3,The listings do not answer this.,"['D07121', 'D07619', 'D07126']",[]
+Q04,DrugRAG top 5,"The medicine Pan 40 Tablet is used to treat:
+
+- Heartburn
+- Gastroesophageal reflux disease (acid reflux)
+- Peptic ulcer disease
+- Zollinger-Ellison syndrome
+
+It also has side effects including diarrhea, flatulence, headache, nausea, stomach pain, vomiting, dizziness, and upper respiratory tract infections.","['D07121', 'D07619', 'D07126', 'D07868', 'D07579']",[]
+Q05,Qwen alone,I cannot answer this.,[],[]
+Q05,DrugRAG top 3,The listings do not answer this.,"['D09372', 'D09312', 'D09569']",[]
+Q05,DrugRAG top 5,The listings do not answer this.,"['D09372', 'D09312', 'D09569', 'D09419', 'D09368']",[]
+Q06,Qwen alone,"Allegra 120mg Tablets are typically used to treat allergic rhinitis and seasonal allergies. They contain fexofenadine hydrochloride, which helps relieve symptoms such as sneezing, runny nose, and itching associated with these conditions. However, please note that the specific use of any medication should be determined by a healthcare professional based on individual health needs.",[],[]
+Q06,DrugRAG top 3,"The Allegra 120mg Tablet is used for treating sneezing and runny nose due to allergies, as well as allergic conditions.","['D00006', 'D00020', 'D00013']",[]
+Q06,DrugRAG top 5,"The Allegra 120mg Tablet is used for treating sneezing and runny nose due to allergies, as well as allergic conditions.","['D00006', 'D00020', 'D00013', 'D08860', 'D11244']",[]
+Q07,Qwen alone,I cannot answer this.,[],[]
+Q07,DrugRAG top 3,The listings do not answer this.,"['D02662', 'D02683', 'D02670']",[]
+Q07,DrugRAG top 5,The listings do not answer this.,"['D02662', 'D02683', 'D02670', 'D02800', 'D02916']",[]
+Q08,Qwen alone,"Thyronorm 50mcg Tablet is primarily used to treat hypothyroidism, which is a condition where the thyroid gland does not produce enough hormones. It helps regulate metabolism and can improve symptoms such as fatigue, weight gain, and cold intolerance associated with low thyroid function.",[],[]
+Q08,DrugRAG top 3,Thyronorm 50mcg Tablet is used to treat Hypothyroidism.,"['D09342', 'D09392', 'D09615']",[]
+Q08,DrugRAG top 5,Thyronorm 50mcg Tablet is used to treat Hypothyroidism.,"['D09342', 'D09392', 'D09615', 'D09452', 'D09764']",[]
+Q09,Qwen alone,I cannot answer this.,[],[]
+Q09,DrugRAG top 3,The listings do not answer this.,"['D04929', 'D05039', 'D05340']",[]
+Q09,DrugRAG top 5,The listings do not answer this.,"['D04929', 'D05039', 'D05340', 'D04997', 'D05246']",[]
+Q10,Qwen alone,I cannot answer this.,[],[]
+Q10,DrugRAG top 3,The listings do not answer this.,"['D03524', 'D01602', 'D03483']",[]
+Q10,DrugRAG top 5,The listings do not answer this.,"['D03524', 'D01602', 'D03483', 'D01565', 'D03838']",[]
+Q11,Qwen alone,I cannot answer this.,[],[]
+Q11,DrugRAG top 3,[1],"['D07574', 'D08384', 'D00806']",['D07574']
+Q11,DrugRAG top 5,[1],"['D07574', 'D08384', 'D00806', 'D07868', 'D07990']",['D07574']
+Q12,Qwen alone,Antihistamines and corticosteroids are commonly used medications for treating allergies.,[],[]
+Q12,DrugRAG top 3,"[1], [2], [3]","['D00819', 'D00244', 'D00233']","['D00233', 'D00244', 'D00819']"
+Q12,DrugRAG top 5,"[1], [2], [4]","['D00819', 'D00244', 'D00233', 'D00653', 'D01004']","['D00244', 'D00653', 'D00819']"
+Q13,Qwen alone,I cannot answer this.,[],[]
+Q13,DrugRAG top 3,"[1], [2]","['D03413', 'D07621', 'D01641']","['D03413', 'D07621']"
+Q13,DrugRAG top 5,"[1], [2], [3]","['D03413', 'D07621', 'D01641', 'D04617', 'D03456']","['D01641', 'D03413', 'D07621']"
+Q14,Qwen alone,"Type 2 diabetes is typically treated with oral medications such as metformin and sulfonylureas, as well as injectable insulin.",[],[]
+Q14,DrugRAG top 3,"[1], [2], [3]","['D01457', 'D07110', 'D02955']","['D01457', 'D02955', 'D07110']"
+Q14,DrugRAG top 5,"[1], [2], [3], [4], [5]","['D01457', 'D07110', 'D02955', 'D03683', 'D02854']","['D01457', 'D02854', 'D02955', 'D03683', 'D07110']"
+Q15,Qwen alone,I cannot answer this.,[],[]
+Q15,DrugRAG top 3,"The listings that mention hair loss as a side effect include:
+
+- [1]: Hairlife 5% Solution
+- [2]: New Hair 4U 2% Solution
+- [3]: New Hair 4U 10% Solution
+
+All three listed medications have hair loss as one of their potential side effects.","['D03495', 'D06365', 'D06398']","['D03495', 'D06365', 'D06398']"
+Q15,DrugRAG top 5,"The listings that mention hair loss as a side effect include:
+
+[Listings]
+- [1]: Hairlife 5% Solution
+- [2]: New Hair 4U 2% Solution
+- [3]: New Hair 4U 10% Solution
+- [4]: Finap Tablet
+
+These medications all have hair loss listed among their potential side effects.","['D03495', 'D06365', 'D06398', 'D02542', 'D06080']","['D02542', 'D03495', 'D06365', 'D06398']"
+Q16,Qwen alone,I cannot answer this.,[],[]
+Q16,DrugRAG top 3,"[Migo Plus Tablet]
+[Migarid 10 Tablet]
+[Migrabeta Plus Tablet]","['D05244', 'D05550', 'D05042']",[]
+Q16,DrugRAG top 5,Migon Plus Tablet and Migarid 10 Tablet are both used to prevent migraines.,"['D05244', 'D05550', 'D05042', 'D05334', 'D05877']",[]
+Q17,Qwen alone,"Paracetamol is commonly found in many over-the-counter pain relievers and fever reducers such as Tylenol, Advil, Aleve, and Motrin. It's also used in some cold medications and cough syrups to alleviate symptoms like headache, body aches, and sore throat. However, the specific brands may vary depending on local regulations and availability.",[],[]
+Q17,DrugRAG top 3,"[1], [3]","['D07611', 'D07203', 'D07433']","['D07433', 'D07611']"
+Q17,DrugRAG top 5,"[1], [2], [3], [4], [5]","['D07611', 'D07203', 'D07433', 'D07173', 'D07774']","['D07173', 'D07203', 'D07433', 'D07611', 'D07774']"
+Q18,Qwen alone,I cannot answer this.,[],[]
+Q18,DrugRAG top 3,"The question ""What dose of amoxicillin should a child take?"" is not directly answered by any of the listed medications. However, I can provide general information that for children under 12 years old, the recommended dose of amoxicillin is typically half the adult dose. For example, if an adult would be given 500 mg of amoxicillin, a child weighing around 40 kg might be prescribed 250 mg. It's important to consult with a healthcare provider for accurate dosing and treatment recommendations specific to your child's situation.","['D05311', 'D05656', 'D07688']",[]
+Q18,DrugRAG top 5,"The dosage for an amoxicillin tablet for children is typically 100 mg per day. This can be given in divided doses throughout the day to ensure proper absorption and effectiveness. However, it's important to consult with a healthcare provider or pharmacist for personalized advice based on the child's specific needs and any existing medical conditions.","['D05311', 'D05656', 'D07688', 'D06298', 'D01324']",[]
+Q19,Qwen alone,I cannot answer this.,[],[]
+Q19,DrugRAG top 3,The listings do not answer this.,"['D00002', 'D00064', 'D00243']",[]
+Q19,DrugRAG top 5,The listings do not answer this.,"['D00002', 'D00064', 'D00243', 'D00103', 'D00017']",[]
+Q20,Qwen alone,I cannot answer this.,[],[]
+Q20,DrugRAG top 3,The listings do not answer this.,"['D03193', 'D08903', 'D01614']",[]
+Q20,DrugRAG top 5,The listings do not answer this.,"['D03193', 'D08903', 'D01614', 'D02919', 'D00275']",[]

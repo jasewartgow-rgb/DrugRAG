@@ -1,0 +1,6 @@
+,Search found it (top 5),Correct,Correct and cited,Refused when it should (of 3)
+0. Original (loose check),0.875,0.42105263157894735,0.10526315789473684,2.0
+1. + example in prompt,0.875,0.7368421052631579,0.631578947368421,3.0
+2. + bigger model (3B),0.875,0.5789473684210527,0.5263157894736842,3.0
+3. + hybrid search and reranker,0.875,0.5789473684210527,0.5263157894736842,3.0
+Qwen alone (baseline),,0.42105263157894735,,3.0

@@ -1,0 +1,4 @@
+,Hit rate at 5,Recall at 5 (multi),Correct,Correct and cited
+BM25 keyword search,0.625,0.0033733565474199706,,
+Qwen alone (no listings),,,0.42105263157894735,
+DrugRAG top 5 (gte-small + FAISS + Qwen),0.875,0.01111463374298284,0.42105263157894735,0.10526315789473684

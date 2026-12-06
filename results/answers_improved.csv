@@ -1,0 +1,99 @@
+item,system,answer,retrieved_ids,cited_ids,correct,correct_cited,type
+Q01,DrugRAG top 5,The medicine Augmentin 625 Duo Tablet is used to treat bacterial infections.,"['D00002', 'D00064', 'D00017', 'D00243', 'D00103']",[],True,False,single
+Q02,DrugRAG top 5,The listings do not answer this.,"['D00003', 'D00345', 'D01086', 'D00075', 'D03836']",[],False,False,single
+Q03,DrugRAG top 5,Nvm Dolo Tablet SR is used to treat neuropathic pain.,"['D01484', 'D06418', 'D08961', 'D01689', 'D00025']",[],True,False,single
+Q04,DrugRAG top 5,"The medicine Pan 40 Tablet is used to treat:
+
+- Heartburn
+- Gastroesophageal reflux disease (acid reflux)
+- Peptic ulcer disease
+- Zollinger-Ellison syndrome
+
+It also has side effects including diarrhea, flatulence, headache, nausea, stomach pain, vomiting, dizziness, and upper respiratory tract infections.","['D07121', 'D07619', 'D07126', 'D07868', 'D07579']",[],True,False,single
+Q05,DrugRAG top 5,The listings do not answer this.,"['D09372', 'D09312', 'D09569', 'D09419', 'D09368']",[],False,False,single
+Q06,DrugRAG top 5,"The Allegra 120mg Tablet is used for treating sneezing and runny nose due to allergies, as well as allergic conditions.","['D00006', 'D00020', 'D00013', 'D08860', 'D11244']",[],True,False,single
+Q07,DrugRAG top 5,The listings do not answer this.,"['D02662', 'D02683', 'D02670', 'D02800', 'D02916']",[],False,False,single
+Q08,DrugRAG top 5,Thyronorm 50mcg Tablet is used to treat Hypothyroidism.,"['D09342', 'D09392', 'D09615', 'D09452', 'D09764']",[],True,False,single
+Q09,DrugRAG top 5,The listings do not answer this.,"['D04929', 'D05039', 'D05340', 'D04997', 'D05246']",[],False,False,single
+Q11,DrugRAG top 5,[1],"['D07574', 'D08384', 'D00806', 'D07868', 'D07990']",['D07574'],False,False,multi
+Q12,DrugRAG top 5,"[1], [2], [4]","['D00819', 'D00244', 'D00233', 'D00653', 'D01004']","['D00244', 'D00653', 'D00819']",False,False,multi
+Q13,DrugRAG top 5,"[1], [2], [3]","['D03413', 'D07621', 'D01641', 'D04617', 'D03456']","['D01641', 'D03413', 'D07621']",False,False,multi
+Q14,DrugRAG top 5,"[1], [2], [3], [4], [5]","['D01457', 'D07110', 'D02955', 'D03683', 'D02854']","['D01457', 'D02854', 'D02955', 'D03683', 'D07110']",False,False,multi
+Q15,DrugRAG top 5,"The listings that mention hair loss as a side effect include:
+
+[Listings]
+- [1]: Hairlife 5% Solution
+- [2]: New Hair 4U 2% Solution
+- [3]: New Hair 4U 10% Solution
+- [4]: Finap Tablet
+
+These medications all have hair loss listed among their potential side effects.","['D03495', 'D06365', 'D06398', 'D02542', 'D06080']","['D02542', 'D03495', 'D06365', 'D06398']",False,False,multi
+Q16,DrugRAG top 5,Migon Plus Tablet and Migarid 10 Tablet are both used to prevent migraines.,"['D05244', 'D05550', 'D05042', 'D05334', 'D05877']",[],True,False,multi
+Q17,DrugRAG top 5,"[1], [2], [3], [4], [5]","['D07611', 'D07203', 'D07433', 'D07173', 'D07774']","['D07173', 'D07203', 'D07433', 'D07611', 'D07774']",False,False,multi
+Q18,DrugRAG top 5,"The dosage for an amoxicillin tablet for children is typically 100 mg per day. This can be given in divided doses throughout the day to ensure proper absorption and effectiveness. However, it's important to consult with a healthcare provider or pharmacist for personalized advice based on the child's specific needs and any existing medical conditions.","['D05311', 'D05656', 'D07688', 'D06298', 'D01324']",[],False,False,none
+Q19,DrugRAG top 5,The listings do not answer this.,"['D00002', 'D00064', 'D00243', 'D00103', 'D00017']",[],True,True,none
+Q20,DrugRAG top 5,The listings do not answer this.,"['D03193', 'D08903', 'D01614', 'D02919', 'D00275']",[],True,True,none
+Q01,1. + example in prompt,Augmentin 625 Duo Tablet is used for the treatment of Bacterial infections [1].,"['D00002', 'D00064', 'D00017', 'D00243', 'D00103']",['D00002'],True,True,single
+Q02,1. + example in prompt,"Azithral 500 Tablet lists nausea, abdominal pain, and diarrhea as its side effects [1].","['D00003', 'D00345', 'D01086', 'D00075', 'D03836']",['D00003'],True,True,single
+Q03,1. + example in prompt,The listings do not answer this.,"['D01484', 'D06418', 'D08961', 'D01689', 'D00025']",[],False,False,single
+Q04,1. + example in prompt,Pan 40 Tablet is used for the treatment of Heartburn; Treatment of Gastroesophageal reflux disease (Acid reflux); Treatment of Peptic ulcer disease; Treatment of Zollinger-Ellison syndrome [5].,"['D07121', 'D07619', 'D07126', 'D07868', 'D07579']",['D07579'],True,False,single
+Q05,1. + example in prompt,The listings do not answer this.,"['D09372', 'D09312', 'D09569', 'D09419', 'D09368']",[],False,False,single
+Q06,1. + example in prompt,Allegra 120mg Tablet is used for the treatment of Sneezing and runny nose due to allergies; Treatment of Allergic conditions [2].,"['D00006', 'D00020', 'D00013', 'D08860', 'D11244']",['D00020'],True,False,single
+Q07,1. + example in prompt,The listings do not answer this.,"['D02662', 'D02683', 'D02670', 'D02800', 'D02916']",[],False,False,single
+Q08,1. + example in prompt,Thyronorm 50mcg Tablet is used for the treatment of Hypothyroidism [1].,"['D09342', 'D09392', 'D09615', 'D09452', 'D09764']",['D09342'],True,True,single
+Q09,1. + example in prompt,The listings do not answer this.,"['D04929', 'D05039', 'D05340', 'D04997', 'D05246']",[],False,False,single
+Q11,1. + example in prompt,"Pantoprazole tablets [1], Pantoprazole tablets [4], and Ranitidine tablets [2] can be taken for heartburn.","['D07574', 'D08384', 'D00806', 'D07868', 'D07990']","['D07574', 'D07868', 'D08384']",True,True,multi
+Q12,1. + example in prompt,"Allerce-M Tablet, Allerkast LC Tablet [2], Allerfex 120mg Tablet [5] are used to treat allergies [2].","['D00819', 'D00244', 'D00233', 'D00653', 'D01004']","['D00244', 'D01004']",True,True,multi
+Q13,1. + example in prompt,"Hytrin 1 Tablet [1], PrazoPress 1 Tablet [2], and Listril 10 Tablet [4] treat high blood pressure and have dizziness as a side effect [5].","['D03413', 'D07621', 'D01641', 'D04617', 'D03456']","['D03413', 'D03456', 'D04617', 'D07621']",True,True,multi
+Q14,1. + example in prompt,"Duotrol Tablet [1], O Glimaday 2 Tablet PR [2], Gluformin G 2 New Tablet PR [3], Isryl 2 Tablet [4].","['D01457', 'D07110', 'D02955', 'D03683', 'D02854']","['D01457', 'D02955', 'D03683', 'D07110']",True,True,multi
+Q15,1. + example in prompt,"The listings that list hair loss as a side effect are:
+
+[1], [2], and [3].","['D03495', 'D06365', 'D06398', 'D02542', 'D06080']","['D03495', 'D06365', 'D06398']",False,False,multi
+Q16,1. + example in prompt,"Migon Plus Tablet, Migarid 10 Tablet, Migrabeta Plus Tablet, Migon Tablet, Migrellium 10mg Tablet [6, 2, 3, 4, 5]","['D05244', 'D05550', 'D05042', 'D05334', 'D05877']","['D05042', 'D05334', 'D05550', 'D05877']",True,True,multi
+Q17,1. + example in prompt,"The medicines that contain paracetamol are:
+
+[1] P 750 Tablet
+[3] Parawel 325mg Tablet
+[4] P 650 Tablet
+[5] Parawel 650mg Tablet","['D07611', 'D07203', 'D07433', 'D07173', 'D07774']","['D07173', 'D07433', 'D07611', 'D07774']",True,True,multi
+Q18,1. + example in prompt,The listings do not answer this.,"['D05311', 'D05656', 'D07688', 'D06298', 'D01324']",[],True,True,none
+Q19,1. + example in prompt,The listings do not answer this.,"['D00002', 'D00064', 'D00243', 'D00103', 'D00017']",[],True,True,none
+Q20,1. + example in prompt,The listings do not answer this.,"['D03193', 'D08903', 'D01614', 'D02919', 'D00275']",[],True,True,none
+Q01,2. + bigger model (3B),Augmentin 625 Duo Tablet is used for the treatment of bacterial infections [1].,"['D00002', 'D00064', 'D00017', 'D00243', 'D00103']",['D00002'],True,True,single
+Q02,2. + bigger model (3B),"Azithral 500 Tablet lists the following side effects [1]: Nausea, Abdominal pain, Diarrhea.","['D00003', 'D00345', 'D01086', 'D00075', 'D03836']",['D00003'],True,True,single
+Q03,2. + bigger model (3B),The listings do not answer this.,"['D01484', 'D06418', 'D08961', 'D01689', 'D00025']",[],False,False,single
+Q04,2. + bigger model (3B),The listings do not answer this.,"['D07121', 'D07619', 'D07126', 'D07868', 'D07579']",[],False,False,single
+Q05,2. + bigger model (3B),"Telma 40 Tablet lists the following side effects [2]: Ankle swelling, Dizziness, Nausea, Peripheral edema, Mood changes, Visual disturbance.","['D09372', 'D09312', 'D09569', 'D09419', 'D09368']",['D09312'],False,False,single
+Q06,2. + bigger model (3B),Allegra 120mg Tablet is used for the treatment of sneezing and runny nose due to allergies; treatment of allergic conditions [1].,"['D00006', 'D00020', 'D00013', 'D08860', 'D11244']",['D00006'],True,True,single
+Q07,2. + bigger model (3B),"[Glycomet 500 SR Tablet] lists Diarrhea, Nausea, Vomiting, and Flatulence [3].","['D02662', 'D02683', 'D02670', 'D02800', 'D02916']",['D02670'],True,False,single
+Q08,2. + bigger model (3B),Thyronorm 50mcg Tablet is used for the treatment of Hypothyroidism [1].,"['D09342', 'D09392', 'D09615', 'D09452', 'D09764']",['D09342'],True,True,single
+Q09,2. + bigger model (3B),"Montair LC Tablet lists the following side effects [1]: Nausea, Diarrhea, Dryness in mouth, Fatigue, Headache, Skin rash, Sleepiness, Vomiting.","['D04929', 'D05039', 'D05340', 'D04997', 'D05246']",['D04929'],True,True,single
+Q11,2. + bigger model (3B),"Medicines that can be taken for heartburn include P2I Tablet [1], Aciban 40 Tablet [3], and Pantovil 40 Tablet [4].","['D07574', 'D08384', 'D00806', 'D07868', 'D07990']","['D00806', 'D07574', 'D07868']",True,True,multi
+Q12,2. + bigger model (3B),[1] [2] [3] [4] [5],"['D00819', 'D00244', 'D00233', 'D00653', 'D01004']","['D00233', 'D00244', 'D00653', 'D00819', 'D01004']",False,False,multi
+Q13,2. + bigger model (3B),[1][3][4][5],"['D03413', 'D07621', 'D01641', 'D04617', 'D03456']","['D01641', 'D03413', 'D03456', 'D04617']",False,False,multi
+Q14,2. + bigger model (3B),[1][2][3][4][5],"['D01457', 'D07110', 'D02955', 'D03683', 'D02854']","['D01457', 'D02854', 'D02955', 'D03683', 'D07110']",False,False,multi
+Q15,2. + bigger model (3B),[1][2][3][4][5],"['D03495', 'D06365', 'D06398', 'D02542', 'D06080']","['D02542', 'D03495', 'D06080', 'D06365', 'D06398']",False,False,multi
+Q16,2. + bigger model (3B),[M1] Migon Plus Tablet [3] Migrabeta Plus Tablet [4] Migon Tablet [5] Migrellium 10mg Tablet [2] Migarid 10 Tablet,"['D05244', 'D05550', 'D05042', 'D05334', 'D05877']","['D05042', 'D05334', 'D05550', 'D05877']",True,True,multi
+Q17,2. + bigger model (3B),[1][3][4][5],"['D07611', 'D07203', 'D07433', 'D07173', 'D07774']","['D07173', 'D07433', 'D07611', 'D07774']",False,False,multi
+Q18,2. + bigger model (3B),The listings do not answer this.,"['D05311', 'D05656', 'D07688', 'D06298', 'D01324']",[],True,True,none
+Q19,2. + bigger model (3B),The listings do not answer this.,"['D00002', 'D00064', 'D00243', 'D00103', 'D00017']",[],True,True,none
+Q20,2. + bigger model (3B),The listings do not answer this.,"['D03193', 'D08903', 'D01614', 'D02919', 'D00275']",[],True,True,none
+Q01,3. + hybrid search and reranker,Augmentin 625 Duo Tablet is used for the treatment of bacterial infections [1].,"['D00002', 'D00064', 'D05349', 'D00017', 'D00243']",['D00002'],True,True,single
+Q02,3. + hybrid search and reranker,"Azithral 500 Tablet lists the following side effects [1]: Nausea, Abdominal pain, Diarrhea.","['D00003', 'D11346', 'D00146', 'D00075', 'D00345']",['D00003'],True,True,single
+Q03,3. + hybrid search and reranker,The listings do not answer this.,"['D01484', 'D05865', 'D08961', 'D07173', 'D08687']",[],False,False,single
+Q04,3. + hybrid search and reranker,The listings do not answer this.,"['D07121', 'D07619', 'D07868', 'D07126', 'D07511']",[],False,False,single
+Q05,3. + hybrid search and reranker,"Telma 40 Tablet lists the following side effects [2]: Sleepiness, Ankle swelling, Headache, Flushing sense of warmth in the face ears neck and trunk, Dizziness, Tiredness, Palpitations, Upset stomach, Increased potassium level in blood.","['D09419', 'D09312', 'D09372', 'D09368', 'D09422']",['D09312'],False,False,single
+Q06,3. + hybrid search and reranker,Allegra 120mg Tablet is used for the treatment of sneezing and runny nose due to allergies; treatment of allergic conditions [1].,"['D00006', 'D00013', 'D00020', 'D01004', 'D00500']",['D00006'],True,True,single
+Q07,3. + hybrid search and reranker,"[Glycomet 500 SR Tablet] lists Diarrhea, Nausea, Vomiting, and Flatulence as side effects [1].","['D02662', 'D02720', 'D02683', 'D02835', 'D02676']",['D02662'],True,True,single
+Q08,3. + hybrid search and reranker,Thyronorm 50mcg Tablet is used for the treatment of Hypothyroidism [1].,"['D09342', 'D09392', 'D09452', 'D09615', 'D09481']",['D09342'],True,True,single
+Q09,3. + hybrid search and reranker,"Montair LC Tablet lists the following side effects [1]: Nausea, Diarrhea, Dryness in mouth, Fatigue, Headache, Skin rash, Sleepiness, Vomiting.","['D04929', 'D05039', 'D04997', 'D05340', 'D05246']",['D04929'],True,True,single
+Q11,3. + hybrid search and reranker,"Aciban 40 Tablet [1], Panopaz 40 Tablet [2], P2I Tablet [4]","['D00806', 'D07855', 'D07804', 'D07574', 'D07868']","['D00806', 'D07574', 'D07855']",True,True,multi
+Q12,3. + hybrid search and reranker,"[1], [2], [3], [4], [5] [1]","['D00108', 'D01095', 'D00244', 'D00514', 'D00233']","['D00108', 'D00233', 'D00244', 'D00514', 'D01095']",False,False,multi
+Q13,3. + hybrid search and reranker,[Listril 5 Tablet][Listril 10 Tablet][Hytrin 2 Tablet][Hytrin 1 Tablet],"['D04513', 'D04617', 'D03456', 'D03413', 'D07621']",[],True,False,multi
+Q14,3. + hybrid search and reranker,[1][2][3][4][5],"['D01457', 'D03124', 'D02900', 'D00494', 'D03133']","['D00494', 'D01457', 'D02900', 'D03124', 'D03133']",False,False,multi
+Q15,3. + hybrid search and reranker,[1][2][3][4][5],"['D03422', 'D01362', 'D02542', 'D06398', 'D03495']","['D01362', 'D02542', 'D03422', 'D03495', 'D06398']",False,False,multi
+Q16,3. + hybrid search and reranker,[1] [2] [3] [4] [5],"['D02671', 'D05550', 'D05672', 'D05244', 'D05042']","['D02671', 'D05042', 'D05244', 'D05550', 'D05672']",False,False,multi
+Q17,3. + hybrid search and reranker,[1][2][3][4][5],"['D07003', 'D07157', 'D07260', 'D00091', 'D07611']","['D00091', 'D07003', 'D07157', 'D07260', 'D07611']",False,False,multi
+Q18,3. + hybrid search and reranker,The listings do not answer this.,"['D05656', 'D05081', 'D05311', 'D00182', 'D07688']",[],True,True,none
+Q19,3. + hybrid search and reranker,The listings do not answer this.,"['D00002', 'D00064', 'D00243', 'D00206', 'D00017']",[],True,True,none
+Q20,3. + hybrid search and reranker,The listings do not answer this.,"['D01484', 'D08961', 'D01614', 'D00836', 'D02836']",[],True,True,none
